@@ -1,0 +1,2 @@
+# Britannia-RP
+Server Rules 
